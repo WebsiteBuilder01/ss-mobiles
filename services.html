@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repair Services | SS Mobiles</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f5f7fa;color:#172033}
+header{background:#101c2c;color:white;padding:18px 5%}
+.logo{font-size:25px;font-weight:bold;color:#20d28b}
+nav{background:white;padding:16px 5%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+nav a{color:#253449;text-decoration:none;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#10233c,#14634d);color:white;padding:35px 6%}
+.hero h1{font-size:30px;margin-bottom:12px}
+.hero p{color:#d8e9e2;line-height:1.5}
+.container{padding:30px 5%}
+.container h2{margin-bottom:20px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 3px 12px #0001}
+.icon{font-size:40px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:9px}
+.card p{font-size:13px;color:#788596;line-height:1.5}
+button{background:#18b978;border:0;padding:12px;border-radius:7px;margin-top:15px;font-weight:bold;width:100%;cursor:pointer}
+.booking{background:white;padding:22px;border-radius:12px;margin-top:30px;box-shadow:0 3px 12px #0001}
+input,select,textarea{width:100%;padding:13px;margin-top:12px;border:1px solid #dce2e9;border-radius:7px;font-size:14px}
+footer{background:#101c2c;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){.services{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SS MOBILES</div>
+<p>Your Trusted Mobile Store</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="sales.html">Sales</a>
+<a href="accessories.html">Accessories</a>
+<a href="services.html">Services</a>
+<a href="used-mobiles.html">Used Mobiles</a>
+</nav>
+<section class="hero">
+<h1>Mobile Repair & Services</h1>
+<p>Expert mobile care. Reliable service. Your device deserves the best.</p>
+</section>
+<section class="container">
+<h2>Our Repair Services</h2>
+<div class="services">
+<div class="card"><div class="icon">📱</div><h3>Display Replacement</h3><p>Cracked or damaged screen repair and replacement.</p></div>
+<div class="card"><div class="icon">🔋</div><h3>Battery Replacement</h3><p>Battery health and replacement services.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Charging Issues</h3><p>Charging port and power-related repairs.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Software Solutions</h3><p>Software updates, troubleshooting and reset assistance.</p></div>
+<div class="card"><div class="icon">🔊</div><h3>Speaker & Mic Repair</h3><p>Fix audio, microphone and speaker problems.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Other Repairs</h3><p>Get help with other smartphone problems.</p></div>
+</div>
+<div class="booking">
+<h2>Request a Repair</h2>
+<form onsubmit="bookRepair(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Your Phone Number" required>
+<input id="model" placeholder="Mobile Brand & Model" required>
+<select id="problem" required>
+<option value="">Select Problem</option>
+<option>Display Damage</option>
+<option>Battery Issue</option>
+<option>Charging Problem</option>
+<option>Software Issue</option>
+<option>Speaker / Microphone</option>
+<option>Other</option>
+</select>
+<textarea id="details" placeholder="Describe your problem (optional)"></textarea>
+<button type="submit">Send Repair Request</button>
+</form>
+</div>
+</section>
+<footer>SS MOBILES<br>© 2026 All Rights Reserved</footer>
+<script>
+function bookRepair(e){
+e.preventDefault();
+const number="91XXXXXXXXXX";
+const msg="Repair Request - SS MOBILES\nName: "+document.getElementById("name").value+"\nPhone: "+document.getElementById("phone").value+"\nMobile: "+document.getElementById("model").value+"\nProblem: "+document.getElementById("problem").value+"\nDetails: "+document.getElementById("details").value;
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
