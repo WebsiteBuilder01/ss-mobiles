@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Mobiles | SS Mobiles</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f5f7fa;color:#172033}
+header{background:#101c2c;color:white;padding:18px 5%}
+.logo{font-size:25px;font-weight:bold;color:#20d28b}
+nav{background:white;padding:16px 5%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+nav a{color:#253449;text-decoration:none;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#10233c,#14634d);color:white;padding:35px 6%}
+.hero h1{font-size:30px;margin-bottom:12px}
+.hero p{color:#d8e9e2}
+.container{padding:30px 5%}
+.container h2{margin-bottom:20px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:white;padding:15px;border-radius:12px;text-align:center;box-shadow:0 3px 12px #0001}
+.phone{height:130px;background:#edf2f7;border-radius:10px;display:grid;place-items:center;font-size:65px;margin-bottom:12px}
+.card h3{font-size:15px;margin-bottom:8px}
+.price{color:#078b5c;font-weight:bold;margin-bottom:10px}
+small{color:#788596}
+button{background:#18b978;border:0;padding:11px;border-radius:7px;margin-top:12px;font-weight:bold;width:100%;cursor:pointer}
+button a{text-decoration:none;color:#063522}
+footer{background:#101c2c;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){.products{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SS MOBILES</div>
+<p>Your Trusted Mobile Store</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="sales.html">Sales</a>
+<a href="accessories.html">Accessories</a>
+<a href="services.html">Services</a>
+<a href="used-mobiles.html">Used Mobiles</a>
+</nav>
+<section class="hero">
+<h1>Explore New Smartphones</h1>
+<p>Discover your next smartphone at SS Mobiles.</p>
+</section>
+<section class="container">
+<h2>Popular Smartphones</h2>
+<div class="products">
+<div class="card"><div class="phone">📱</div><h3>iPhone 16</h3><p class="price">Contact for Price</p><small>Apple</small><button onclick="enquire('iPhone 16')">Enquire Now</button></div>
+<div class="card"><div class="phone">📱</div><h3>Samsung S25</h3><p class="price">Contact for Price</p><small>Samsung</small><button onclick="enquire('Samsung S25')">Enquire Now</button></div>
+<div class="card"><div class="phone">📱</div><h3>OnePlus 13</h3><p class="price">Contact for Price</p><small>OnePlus</small><button onclick="enquire('OnePlus 13')">Enquire Now</button></div>
+<div class="card"><div class="phone">📱</div><h3>Nothing Phone</h3><p class="price">Contact for Price</p><small>Nothing</small><button onclick="enquire('Nothing Phone')">Enquire Now</button></div>
+<div class="card"><div class="phone">📱</div><h3>Redmi Note Series</h3><p class="price">Contact for Price</p><small>Xiaomi</small><button onclick="enquire('Redmi Note Series')">Enquire Now</button></div>
+<div class="card"><div class="phone">📱</div><h3>Realme Series</h3><p class="price">Contact for Price</p><small>Realme</small><button onclick="enquire('Realme Series')">Enquire Now</button></div>
+</div>
+</section>
+<footer>SS MOBILES<br>© 2026 All Rights Reserved</footer>
+<script>
+function enquire(phone){
+const number="91XXXXXXXXXX";
+const message="Hello SS Mobiles, I am interested in buying "+phone+". Please share the details.";
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
