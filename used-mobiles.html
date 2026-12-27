@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy & Sell Used Phones | SS Mobiles</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f5f7fa;color:#172033}
+header{background:#101c2c;color:white;padding:18px 5%}
+.logo{font-size:25px;font-weight:bold;color:#20d28b}
+nav{background:white;padding:16px 5%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+nav a{color:#253449;text-decoration:none;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#10233c,#14634d);color:white;padding:40px 6%}
+.hero h1{font-size:30px;margin-bottom:12px}
+.hero p{color:#d8e9e2;line-height:1.5}
+.container{padding:30px 5%}
+.container h2{margin-bottom:18px}
+.actions{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.action{background:white;padding:22px 15px;border-radius:12px;text-align:center;box-shadow:0 3px 12px #0001}
+.icon{font-size:45px;margin-bottom:12px}
+.action p{font-size:13px;color:#788596;line-height:1.5;margin-top:8px}
+button{background:#18b978;border:0;padding:12px;border-radius:7px;margin-top:15px;font-weight:bold;width:100%;cursor:pointer}
+.formbox{background:white;padding:22px;border-radius:12px;margin-top:25px;box-shadow:0 3px 12px #0001}
+input,select,textarea{width:100%;padding:13px;margin-top:12px;border:1px solid #dce2e9;border-radius:7px;font-size:14px}
+footer{background:#101c2c;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){.actions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SS MOBILES</div>
+<p>Your Trusted Mobile Store</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="sales.html">Sales</a>
+<a href="accessories.html">Accessories</a>
+<a href="services.html">Services</a>
+<a href="used-mobiles.html">Used Mobiles</a>
+</nav>
+<section class="hero">
+<h1>Buy & Sell Used Mobiles</h1>
+<p>Great deals on pre-owned smartphones. Give your old phone a new life!</p>
+</section>
+<section class="container">
+<h2>What Would You Like To Do?</h2>
+<div class="actions">
+<div class="action">
+<div class="icon">📱</div>
+<h3>Buy a Used Phone</h3>
+<p>Explore available pre-owned smartphones at attractive prices.</p>
+<button onclick="showForm('buy')">Find a Phone</button>
+</div>
+<div class="action">
+<div class="icon">💰</div>
+<h3>Sell Your Old Phone</h3>
+<p>Get an estimated offer for your smartphone. Easy and simple.</p>
+<button onclick="showForm('sell')">Sell My Phone</button>
+</div>
+</div>
+<div class="formbox" id="formbox">
+<h2 id="formtitle">Sell or Buy Your Phone</h2>
+<form onsubmit="sendRequest(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Your WhatsApp Number" required>
+<input id="model" placeholder="Mobile Brand & Model" required>
+<select id="condition">
+<option value="">Select Phone Condition</option>
+<option>Like New</option>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Damaged</option>
+</select>
+<textarea id="details" placeholder="Additional details or expected price"></textarea>
+<button type="submit">Continue on WhatsApp</button>
+</form>
+</div>
+</section>
+<footer>SS MOBILES<br>Buy | Sell | Upgrade<br>© 2026 All Rights Reserved</footer>
+<script>
+let mode="sell";
+function showForm(type){
+mode=type;
+document.getElementById("formtitle").innerText=type==="buy"?"Find a Used Phone":"Sell Your Old Phone";
+document.getElementById("formbox").scrollIntoView({behavior:"smooth"});
+}
+function sendRequest(e){
+e.preventDefault();
+const number="91XXXXXXXXXX";
+const msg="SS MOBILES - "+(mode==="buy"?"Used Phone Buying Enquiry":"Old Phone Selling Enquiry")+"\nName: "+document.getElementById("name").value+"\nContact: "+document.getElementById("phone").value+"\nPhone Model: "+document.getElementById("model").value+"\nCondition: "+document.getElementById("condition").value+"\nDetails: "+document.getElementById("details").value;
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
