@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessories | SS Mobiles</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f5f7fa;color:#172033}
+header{background:#101c2c;color:white;padding:18px 5%}
+.logo{font-size:25px;font-weight:bold;color:#20d28b}
+nav{background:white;padding:16px 5%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+nav a{color:#253449;text-decoration:none;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#10233c,#14634d);color:white;padding:35px 6%}
+.hero h1{font-size:30px;margin-bottom:12px}
+.hero p{color:#d8e9e2}
+.container{padding:30px 5%}
+.container h2{margin-bottom:20px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:white;padding:15px;border-radius:12px;text-align:center;box-shadow:0 3px 12px #0001}
+.product-icon{height:130px;background:#edf2f7;border-radius:10px;display:grid;place-items:center;font-size:65px;margin-bottom:12px}
+.card h3{font-size:15px;margin-bottom:8px}
+.price{color:#078b5c;font-weight:bold;margin-bottom:10px}
+small{color:#788596}
+button{background:#18b978;border:0;padding:11px;border-radius:7px;margin-top:12px;font-weight:bold;width:100%;cursor:pointer}
+footer{background:#101c2c;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){.products{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SS MOBILES</div>
+<p>Your Trusted Mobile Store</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="sales.html">Sales</a>
+<a href="accessories.html">Accessories</a>
+<a href="services.html">Services</a>
+<a href="used-mobiles.html">Used Mobiles</a>
+</nav>
+<section class="hero">
+<h1>Mobile Accessories</h1>
+<p>Everything your smartphone needs, in one place.</p>
+</section>
+<section class="container">
+<h2>Explore Accessories</h2>
+<div class="products">
+<div class="card"><div class="product-icon">🎧</div><h3>Wireless Earbuds</h3><p class="price">Contact for Price</p><small>Audio</small><button onclick="enquire('Wireless Earbuds')">Enquire Now</button></div>
+<div class="card"><div class="product-icon">🔌</div><h3>Fast Chargers</h3><p class="price">Contact for Price</p><small>Charging</small><button onclick="enquire('Fast Chargers')">Enquire Now</button></div>
+<div class="card"><div class="product-icon">🔋</div><h3>Power Banks</h3><p class="price">Contact for Price</p><small>Power</small><button onclick="enquire('Power Banks')">Enquire Now</button></div>
+<div class="card"><div class="product-icon">📱</div><h3>Mobile Covers</h3><p class="price">Contact for Price</p><small>Protection</small><button onclick="enquire('Mobile Covers')">Enquire Now</button></div>
+<div class="card"><div class="product-icon">🛡️</div><h3>Screen Protectors</h3><p class="price">Contact for Price</p><small>Protection</small><button onclick="enquire('Screen Protectors')">Enquire Now</button></div>
+<div class="card"><div class="product-icon">🎮</div><h3>Gaming Accessories</h3><p class="price">Contact for Price</p><small>Gaming</small><button onclick="enquire('Gaming Accessories')">Enquire Now</button></div>
+</div>
+</section>
+<footer>SS MOBILES<br>© 2026 All Rights Reserved</footer>
+<script>
+function enquire(product){
+const number="91XXXXXXXXXX";
+const message="Hello SS Mobiles, I am interested in "+product+". Please share the details.";
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
