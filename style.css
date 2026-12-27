@@ -1,0 +1,168 @@
+
+/* SS MOBILES - GLOBAL STYLES */
+
+:root {
+  --primary: #101c2c;
+  --green: #18b978;
+  --background: #f5f7fa;
+  --text: #172033;
+  --muted: #788596;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 20px 5%;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+nav {
+  background: white;
+  padding: 16px 5%;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px #00000008;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--green);
+}
+
+.hero {
+  background: linear-gradient(120deg, #10233c, #14634d);
+  color: white;
+  padding: 55px 7%;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.7;
+  color: #d8e9e2;
+}
+
+.container {
+  padding: 35px 6%;
+}
+
+.section-title,
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.product,
+.card,
+.action {
+  background: white;
+  padding: 16px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 15px #00000009;
+}
+
+.phone,
+.product-icon {
+  height: 130px;
+  background: #edf2f7;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 60px;
+  margin-bottom: 12px;
+}
+
+.price {
+  color: #078b5c;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button,
+.btn {
+  background: var(--green);
+  color: #063522;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover,
+.btn:hover {
+  background: #12a86c;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border: 1px solid #dce2e9;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  line-height: 2;
+}
+
+@media(max-width:600px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .container {
+    padding: 28px 5%;
+  }
+}
