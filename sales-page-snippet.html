@@ -1,0 +1,24 @@
+<!-- Add this link inside <head> of sales.html -->
+<link rel="stylesheet" href="catalogue-style.css">
+
+<!-- Put this section where the product catalogue should appear, inside <body>. -->
+<section class="ss-catalogue">
+  <h2>Explore Our Devices</h2>
+  <p>Find your preferred phone or tablet and enquire with SS Mobiles.</p>
+  <div class="ss-catalogue-tools">
+    <input id="ss-product-search" type="search" placeholder="Search model, brand or storage...">
+    <select id="ss-brand-filter"><option value="">All brands</option></select>
+    <select id="ss-price-sort">
+      <option value="">Default order</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+      <option value="az">Model: A to Z</option>
+    </select>
+  </div>
+  <p id="ss-product-count" aria-live="polite"></p>
+  <div id="ss-product-grid"></div>
+</section>
+
+<!-- Add these immediately before </body>, in this exact order. -->
+<script src="products.js"></script>
+<script src="catalogue.js" defer></script>
