@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>New Mobiles | SS Mobiles</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalogue-style.css">
 <script src="script.js" defer></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -47,8 +48,29 @@ footer{background:#101c2c;color:white;text-align:center;padding:25px;margin-top:
 <h1>Explore New Smartphones</h1>
 <p>Discover your next smartphone at SS Mobiles.</p>
 </section>
-<section class="container">
-<h2>Popular Smartphones</h2>
+<section class="ss-catalogue">
+  <h2>Explore Our Devices</h2>
+  <p>Find your preferred phone or tablet and enquire with SS Mobiles.</p>
+
+  <div class="ss-catalogue-tools">
+    <input id="ss-product-search" type="search"
+      placeholder="Search model, brand or storage...">
+
+    <select id="ss-brand-filter">
+      <option value="">All brands</option>
+    </select>
+
+    <select id="ss-price-sort">
+      <option value="">Default order</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+      <option value="az">Model: A to Z</option>
+    </select>
+  </div>
+
+  <p id="ss-product-count"></p>
+  <div id="ss-product-grid"></div>
+</section>
 <div class="products">
 <div class="card"><div class="phone">📱</div><h3>iPhone 16</h3><p class="price">Contact for Price</p><small>Apple</small><button onclick="enquire('iPhone 16')">Enquire Now</button></div>
 <div class="card"><div class="phone">📱</div><h3>Samsung S25</h3><p class="price">Contact for Price</p><small>Samsung</small><button onclick="enquire('Samsung S25')">Enquire Now</button></div>
@@ -66,5 +88,7 @@ const message="Hello SS Mobiles, I am interested in buying "+phone+". Please sha
 window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank");
 }
 </script>
+  <script src="products.js"></script>
+<script src="catalogue.js" defer></script>
 </body>
 </html>
