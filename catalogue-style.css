@@ -1,2 +1,22 @@
-/* SS Mobiles product catalogue */
-.ss-catalogue{padding:28px 16px;max-width:1200px;margin:auto}.ss-catalogue h2{margin:0 0 8px}.ss-catalogue-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.ss-catalogue-tools input,.ss-catalogue-tools select{width:100%;min-width:0;padding:12px;border:1px solid #d5dbe5;border-radius:10px;background:#fff;color:#172033;font:inherit}.ss-catalogue #ss-product-count{color:#667085;font-size:14px;margin:10px 0}.ss-catalogue #ss-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.ss-product-card{border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column;min-width:0;box-shadow:0 3px 12px rgba(16,24,40,.05)}.ss-product-image{height:170px;background:#f3f6fa;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:#667085}.ss-product-image span{font-size:54px}.ss-product-image small{font-size:12px}.ss-product-image img{width:100%;height:100%;object-fit:contain;padding:10px}.ss-product-info{padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;flex:1}.ss-product-brand{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#087f5b;font-weight:700}.ss-product-info h3{font-size:16px;line-height:1.35;margin:0;color:#172033}.ss-product-info p{font-size:13px;color:#667085;margin:0}.ss-product-info strong{font-size:18px;color:#101828;margin:5px 0}.ss-enquire-btn{display:block;text-align:center;text-decoration:none;background:#087f5b;color:white;padding:10px 12px;border-radius:8px;font-weight:700;font-size:13px;width:100%;margin-top:auto}.ss-no-results{grid-column:1/-1;padding:24px;text-align:center;color:#667085}@media(max-width:850px){.ss-catalogue #ss-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ss-catalogue-tools{grid-template-columns:1fr}}@media(max-width:390px){.ss-product-image{height:135px}.ss-product-info{padding:10px}.ss-product-info h3{font-size:14px}}
+/* SS Mobiles: 50% photo + 50% specifications layout */
+.ss-catalogue{padding:28px 16px;max-width:1200px;margin:auto}
+.ss-catalogue h2{margin:0 0 8px}
+.ss-catalogue-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.ss-catalogue-tools input,.ss-catalogue-tools select{width:100%;min-width:0;padding:12px;border:1px solid #d5dbe5;border-radius:10px;background:#fff;color:#172033;font:inherit}
+.ss-catalogue #ss-product-count{color:#667085;font-size:14px;margin:10px 0}
+/* Two product cards per row on wide screens; each card is split 50/50. */
+.ss-catalogue #ss-product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ss-product-card{display:grid;grid-template-columns:50% 50%;align-items:stretch;min-width:0;min-height:190px;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 3px 12px rgba(16,24,40,.05)}
+.ss-product-image{width:100%;height:100%;min-height:190px;background:#f3f6fa;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:#667085;overflow:hidden}
+.ss-product-image img{display:block;width:100%;height:100%;min-height:190px;max-height:260px;object-fit:contain;padding:10px;box-sizing:border-box}
+.ss-product-image span{font-size:48px}
+.ss-product-image small{font-size:12px;text-align:center;padding:0 6px}
+.ss-product-info{padding:14px 12px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;min-width:0}
+.ss-product-brand{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#087f5b;font-weight:700}
+.ss-product-info h3{font-size:16px;line-height:1.3;margin:0;color:#172033;overflow-wrap:anywhere}
+.ss-product-info p{font-size:13px;line-height:1.45;color:#667085;margin:0;overflow-wrap:anywhere}
+.ss-product-info strong{font-size:18px;color:#101828;margin:4px 0}
+.ss-enquire-btn{display:block;text-align:center;text-decoration:none;background:#087f5b;color:#fff;padding:10px 9px;border-radius:8px;font-weight:700;font-size:12px;width:100%;margin-top:5px;box-sizing:border-box}
+.ss-no-results{grid-column:1/-1;padding:24px;text-align:center;color:#667085}
+@media(max-width:760px){.ss-catalogue #ss-product-grid{grid-template-columns:1fr}.ss-catalogue-tools{grid-template-columns:1fr}}
+@media(max-width:380px){.ss-product-card{min-height:165px}.ss-product-image,.ss-product-image img{min-height:165px}.ss-product-info{padding:10px 8px;gap:6px}.ss-product-info h3{font-size:14px}.ss-product-info p{font-size:12px}.ss-product-info strong{font-size:16px}.ss-enquire-btn{font-size:11px;padding:9px 6px}}
