@@ -1,291 +1,340 @@
+
 window.ssMobilesProducts = [
   {
     "category": "iPad",
     "model": "iPad (8th generation)",
     "configuration": "Wi-Fi, 32GB",
-    "price": 29900
+    "price": 29900,
+    "image": "images/apple/001-ipad-8th-generation.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air (4th generation)",
     "configuration": "Wi-Fi, 64GB",
-    "price": 54900
+    "price": 54900,
+    "image": "images/apple/002-ipad-air-4th-generation.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 11-inch (2020)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 71900
+    "price": 71900,
+    "image": "images/apple/003-ipad-pro-11-2020.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 12.9-inch (2020)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 89900
+    "price": 89900,
+    "image": "images/apple/004-ipad-pro-12-9-2020.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 12",
     "configuration": "64GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/005-iphone-12.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 12 Pro",
     "configuration": "128GB",
-    "price": 119900
+    "price": 119900,
+    "image": "images/apple/006-iphone-12-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 12 Pro Max",
     "configuration": "128GB",
-    "price": 129900
+    "price": 129900,
+    "image": "images/apple/007-iphone-12-pro-max.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 12 mini",
     "configuration": "64GB",
-    "price": 69900
+    "price": 69900,
+    "image": "images/apple/008-iphone-12-mini.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone SE (2nd generation)",
     "configuration": "64GB",
-    "price": 42500
+    "price": 42500,
+    "image": "images/apple/009-iphone-se-2nd-generation.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad (9th generation)",
     "configuration": "Wi-Fi, 64GB",
-    "price": 30900
+    "price": 30900,
+    "image": "images/apple/010-ipad-9th-generation.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 11-inch (M1)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 71900
+    "price": 71900,
+    "image": "images/apple/011-ipad-pro-11-m1.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 12.9-inch (M1)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 99900
+    "price": 99900,
+    "image": "images/apple/012-ipad-pro-12-9-m1.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad mini (6th generation)",
     "configuration": "Wi-Fi, 64GB",
-    "price": 49900
+    "price": 49900,
+    "image": "images/apple/013-ipad-mini-6th-generation.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 13",
     "configuration": "128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/014-iphone-13.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 13 Pro",
     "configuration": "128GB",
-    "price": 119900
+    "price": 119900,
+    "image": "images/apple/015-iphone-13-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 13 Pro Max",
     "configuration": "128GB",
-    "price": 129900
+    "price": 129900,
+    "image": "images/apple/016-iphone-13-pro-max.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 13 mini",
     "configuration": "128GB",
-    "price": 69900
+    "price": 69900,
+    "image": "images/apple/017-iphone-13-mini.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad (10th generation)",
     "configuration": "Wi-Fi, 64GB",
-    "price": 44900
+    "price": 44900,
+    "image": "images/apple/018-ipad-10th-generation.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air (5th generation, M1)",
     "configuration": "Wi-Fi, 64GB",
-    "price": 54900
+    "price": 54900,
+    "image": "images/apple/019-ipad-air-5th-generation-m1.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 11-inch (M2)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 81900
+    "price": 81900,
+    "image": "images/apple/020-ipad-pro-11-m2.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 12.9-inch (M2)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 112900
+    "price": 112900,
+    "image": "images/apple/021-ipad-pro-12-9-m2.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 14",
     "configuration": "128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/022-iphone-14.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 14 Plus",
     "configuration": "128GB",
-    "price": 89900
+    "price": 89900,
+    "image": "images/apple/023-iphone-14-plus.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 14 Pro",
     "configuration": "128GB",
-    "price": 129900
+    "price": 129900,
+    "image": "images/apple/024-iphone-14-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 14 Pro Max",
     "configuration": "128GB",
-    "price": 139900
+    "price": 139900,
+    "image": "images/apple/025-iphone-14-pro-max.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone SE (3rd generation)",
     "configuration": "64GB",
-    "price": 43900
+    "price": 43900,
+    "image": "images/apple/026-iphone-se-3rd-generation.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 15",
     "configuration": "128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/027-iphone-15.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 15 Plus",
     "configuration": "128GB",
-    "price": 89900
+    "price": 89900,
+    "image": "images/apple/028-iphone-15-plus.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 15 Pro",
     "configuration": "128GB",
-    "price": 134900
+    "price": 134900,
+    "image": "images/apple/029-iphone-15-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 15 Pro Max",
     "configuration": "256GB",
-    "price": 159900
+    "price": 159900,
+    "image": "images/apple/030-iphone-15-pro-max.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air 11-inch (M2)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 59900
+    "price": 59900,
+    "image": "images/apple/031-ipad-air-11-m2.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air 13-inch (M2)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/032-ipad-air-13-m2.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 11-inch (M4)",
     "configuration": "Wi-Fi, 256GB",
-    "price": 99900
+    "price": 99900,
+    "image": "images/apple/033-ipad-pro-11-m4.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 13-inch (M4)",
     "configuration": "Wi-Fi, 256GB",
-    "price": 129900
+    "price": 129900,
+    "image": "images/apple/034-ipad-pro-13-m4.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad mini (A17 Pro)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 49900
+    "price": 49900,
+    "image": "images/apple/035-ipad-mini-a17-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 16",
     "configuration": "128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/036-iphone-16.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 16 Plus",
     "configuration": "128GB",
-    "price": 89900
+    "price": 89900,
+    "image": "images/apple/037-iphone-16-plus.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 16 Pro",
     "configuration": "128GB",
-    "price": 119900
+    "price": 119900,
+    "image": "images/apple/038-iphone-16-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 16 Pro Max",
     "configuration": "256GB",
-    "price": 144900
+    "price": 144900,
+    "image": "images/apple/039-iphone-16-pro-max.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad (A16)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 34900
+    "price": 34900,
+    "image": "images/apple/040-ipad-a16.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air 11-inch (M3)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 59900
+    "price": 59900,
+    "image": "images/apple/041-ipad-air-11-m3.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Air 13-inch (M3)",
     "configuration": "Wi-Fi, 128GB",
-    "price": 79900
+    "price": 79900,
+    "image": "images/apple/042-ipad-air-13-m3.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 11-inch (M5)",
     "configuration": "Wi-Fi, 256GB",
-    "price": 99990
+    "price": 99990,
+    "image": "images/apple/043-ipad-pro-11-m5.jpg"
   },
   {
     "category": "iPad",
     "model": "iPad Pro 13-inch (M5)",
     "configuration": "Wi-Fi, 256GB",
-    "price": 129900
+    "price": 129900,
+    "image": "images/apple/044-ipad-pro-13-m5.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 17",
     "configuration": "256GB",
-    "price": 82900
+    "price": 82900,
+    "image": "images/apple/045-iphone-17.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 17 Air",
     "configuration": "256GB",
-    "price": 119900
+    "price": 119900,
+    "image": "images/apple/046-iphone-17-air.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 17 Pro",
     "configuration": "256GB",
-    "price": 134900
+    "price": 134900,
+    "image": "images/apple/047-iphone-17-pro.jpg"
   },
   {
     "category": "iPhone",
     "model": "iPhone 17 Pro Max",
     "configuration": "256GB",
-    "price": 149900
+    "price": 149900,
+    "image": "images/apple/048-iphone-17-pro-max.jpg"
   },
   {
     "category": "iPad",
